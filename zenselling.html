@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ZEN - Order</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #eef2df, #f8f5eb);
+            color: #3f4728;
+            padding: 30px 15px;
+        }
+
+        /* HEADER */
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .header h1 {
+            font-size: 42px;
+            margin: 0;
+            letter-spacing: 5px;
+            color: #65733c;
+        }
+
+        .header p {
+            margin-top: 10px;
+            color: #777;
+            font-size: 15px;
+        }
+
+        /* MENU */
+        .menu-title {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .menu-title h2 {
+            margin: 0;
+            font-size: 28px;
+        }
+
+        .menu-title p {
+            color: #777;
+        }
+
+        .menu {
+            max-width: 900px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        /* CARD */
+        .drink-card {
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            padding: 18px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+            transition: 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .drink-card:hover {
+            transform: translateY(-7px);
+            box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+        }
+
+        .drink-card img {
+            width: 80%;
+            height: 230px;
+            object-fit: contain;
+            border-radius: 15px;
+            
+        }
+
+        .drink-card h2 {
+            margin: 15px 0 5px;
+            color: #65733c;
+        }
+
+        .drink-card p {
+            margin: 0;
+            font-size: 14px;
+            color: #777;
+            font-style: italic;
+        }
+
+        .price {
+            display: inline-block;
+            margin-top: 12px;
+            background: #65733c;
+            color: white;
+            padding: 7px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* ORDER FORM */
+        .container {
+            max-width: 550px;
+            margin: auto;
+            background: rgba(255,255,255,0.95);
+            padding: 30px;
+            border-radius: 22px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+        }
+
+        .container h1 {
+            text-align: center;
+            color: #65733c;
+            margin-top: 0;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #888;
+            margin-bottom: 25px;
+        }
+
+        label {
+            font-weight: bold;
+            display: block;
+            margin-top: 17px;
+            color: #4d5630;
+        }
+
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 13px;
+            margin-top: 7px;
+            border: 1px solid #d5d5d5;
+            border-radius: 10px;
+            font-size: 15px;
+            outline: none;
+            background: #fafafa;
+        }
+
+        input:focus,
+        select:focus,
+        textarea:focus {
+            border-color: #65733c;
+            background: white;
+        }
+
+        textarea {
+            min-height: 90px;
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 25px;
+            background: #65733c;
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #4f5b2e;
+            transform: translateY(-2px);
+        }
+
+        /* MOBILE */
+        @media (max-width: 650px) {
+
+            body {
+                padding: 20px 12px;
+            }
+
+            .header h1 {
+                font-size: 34px;
+            }
+
+            .menu {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .drink-card img {
+                height: 230px;
+            }
+
+            .container {
+                padding: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <div class="header">
+        <h1>ZEN</h1>
+        <p>Relax • Refresh • Enjoy</p>
+    </div>
+
+
+    <!-- MENU -->
+    <div class="menu-title">
+        <h2>OUR MENU</h2>
+        <p>Please choose your favourite tea 🍵</p>
+    </div>
+
+
+    <div class="menu">
+
+        <!-- GREEN TEA -->
+        <div class="drink-card">
+
+            <img src="image/greentea.png.png.png" alt="Green Tea">
+
+            <h2>GREEN TEA</h2>
+
+            <p>One sip, one moment of calm.</p>
+
+            <span class="price">RM7</span>
+
+        </div>
+
+
+        <!-- MILK TEA -->
+        <div class="drink-card">
+
+            <img src="image/milk tea.png.png.png" alt="Milk Tea">
+
+            <h2>MILK TEA</h2>
+
+            <p>Sweetness in every sip.</p>
+
+            <span class="price">RM7</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- ORDER FORM -->
+    <div class="container">
+
+        <h1>ZEN ORDER</h1>
+
+        <p class="subtitle">
+            Fill in your details to place your order 🧋
+        </p>
+
+        <form onsubmit="sendOrder(); return false;">
+
+            <label>Nama</label>
+            <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan nama anda"
+                required
+            >
+
+            <label>No.Blok</label>
+            <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan no.blok(contoh:B517)"
+                required
+            >
+
+
+            <label>Pilihan Minuman</label>
+
+            <select id="minuman">
+
+                <option value="Green Tea">
+                    Green Tea - RM7
+                </option>
+
+                <option value="Milk Tea">
+                    Milk Tea - RM7
+                </option>
+
+            </select>
+
+
+            <label>Kuantiti</label>
+
+            <input
+                type="number"
+                id="kuantiti"
+                min="1"
+                value="1"
+                required
+            >
+
+
+            <label>Pilihan Pesanan</label>
+
+            <select id="pickup">
+
+                <option value="Self Pick Up - B517">
+                    Self Pick Up - B517
+                </option>
+
+                <option value="COD - RM1">
+                    COD - RM1
+                </option>
+
+            </select>
+
+
+            <label>Catatan</label>
+
+            <textarea
+                id="catatan"
+                placeholder="Contoh: kurang manis, kurang ais..."
+            ></textarea>
+
+
+            <button type="submit">
+                HANTAR PESANAN ➜
+            </button>
+
+        </form>
+
+    </div>
+
+
+    <script>
+
+        function sendOrder() {
+
+            let nama =
+                document.getElementById("nama").value;
+
+            let minuman =
+                document.getElementById("minuman").value;
+
+            let kuantiti =
+                document.getElementById("kuantiti").value;
+
+            let pickup =
+                document.getElementById("pickup").value;
+
+            let catatan =
+                document.getElementById("catatan").value;
+
+
+            // Harga minuman
+            let harga = 7 * kuantiti;
+
+
+            // Tambah RM1 jika COD
+            if (pickup === "COD - RM1") {
+                harga = harga + 1;
+            }
+
+
+            let mesej =
+                "🌿 *ZEN - PESANAN BARU*%0A%0A" +
+
+                "Nama: " + nama + "%0A" +
+
+                "Minuman: " + minuman + "%0A" +
+
+                "Kuantiti: " + kuantiti + "%0A" +
+
+                "Pilihan: " + pickup + "%0A" +
+
+                "Catatan: " + catatan + "%0A%0A" +
+
+                "💰 Jumlah: RM" + harga;
+
+
+            // Nombor WhatsApp
+            let nombor = "60136602757";
+
+
+            let link =
+                "https://wa.me/" +
+                nombor +
+                "?text=" +
+                mesej;
+
+
+            window.open(link, "_blank");
+        }
+
+    </script>
+
+</body>
+</html>
